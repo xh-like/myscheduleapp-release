@@ -1,6 +1,6 @@
 {
-    "versionCode": 120,
-    "versionName": "3.5.4",
+    "versionCode": 121,
+    "versionName": "3.5.5",
     "apkUrl": "https://ghfast.top/https://raw.githubusercontent.com/xh-like/myscheduleapp-release/main/app-release.apk",
     "mirrors": [
         "https://ghfast.top/https://raw.githubusercontent.com/xh-like/myscheduleapp-release/main/app-release.apk",
@@ -9,11 +9,12 @@
         "https://raw.githubusercontent.com/xh-like/myscheduleapp-release/main/app-release.apk",
         "https://xh-like.github.io/myscheduleapp-release/app-release.apk"
     ],
-    "size": 11575844,
-    "sha256": "9801E374DE98D0C433C59749DDADCD6856266FB5A90EA8D73B452D8E70EC2FCF",
+    "size": 11592125,
+    "sha256": "260723D7733E4D63D6D827D01F8C4E915B40D466E1FB9792380184BCD8859243",
     "force": false,
-    "publishedAt": "2026-11-27 11:08",
+    "publishedAt": "2026-11-28 21:13",
     "notes": [
-        "1、修复更新下载失败，部分功能优化体验"
+        "1、「测试」标签移至「定位打卡」行尾右侧，与标题同行展示",
+        "2、修复「常用功能」面板打开闪退的问题"
     ]
 }
