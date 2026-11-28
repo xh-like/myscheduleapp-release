@@ -1,6 +1,6 @@
 {
-    "versionCode": 121,
-    "versionName": "3.5.5",
+    "versionCode": 122,
+    "versionName": "3.5.6",
     "apkUrl": "https://ghfast.top/https://raw.githubusercontent.com/xh-like/myscheduleapp-release/main/app-release.apk",
     "mirrors": [
         "https://ghfast.top/https://raw.githubusercontent.com/xh-like/myscheduleapp-release/main/app-release.apk",
@@ -10,11 +10,12 @@
         "https://xh-like.github.io/myscheduleapp-release/app-release.apk"
     ],
     "size": 11592125,
-    "sha256": "260723D7733E4D63D6D827D01F8C4E915B40D466E1FB9792380184BCD8859243",
+    "sha256": "65757A5DA663706A49BEA8EB2DA36E18B505048AF7FEAFE2BCB036D7182E948D",
     "force": false,
-    "publishedAt": "2026-11-28 21:13",
+    "publishedAt": "2026-11-28 21:26",
     "notes": [
-        "1、「测试」标签移至「定位打卡」行尾右侧，与标题同行展示",
-        "2、修复「常用功能」面板打开闪退的问题"
+        "1、修复点「立即更新」闪退/安装失败（安装包 URI 授权丢失）",
+        "2、「测试」标签移至「定位打卡」行尾右侧，与标题同行展示",
+        "3、修复「常用功能」面板打开闪退的问题"
     ]
 }
