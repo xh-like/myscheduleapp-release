@@ -1,6 +1,6 @@
 {
-    "versionCode": 123,
-    "versionName": "3.5.7",
+    "versionCode": 185,
+    "versionName": "4.0",
     "apkUrl": "https://ghfast.top/https://raw.githubusercontent.com/xh-like/myscheduleapp-release/main/app-release.apk",
     "mirrors": [
         "https://ghfast.top/https://raw.githubusercontent.com/xh-like/myscheduleapp-release/main/app-release.apk",
@@ -9,13 +9,11 @@
         "https://raw.githubusercontent.com/xh-like/myscheduleapp-release/main/app-release.apk",
         "https://xh-like.github.io/myscheduleapp-release/app-release.apk"
     ],
-    "size": 11620797,
-    "sha256": "6D9B2BDB91937D4E38296AB2B2FF388D865EC7CCE3A5B2F12601A1DF7D072720",
+    "size": 6836655,
+    "sha256": "DF5FE22DC967682CEA115E26E4C37EAA34C7940444AE0BD8194F700C001232F5",
     "force": false,
-    "publishedAt": "2026-11-29 23:46",
+    "publishedAt": "2026-12-05 14:04",
     "notes": [
-        "1、增加了神秘的东西，请自行探索",
-        "2、优化底部悬浮栏 UI",
-        "3、优化设置页 UI"
+        "优化软件ui，接入更多功能"
     ]
 }
