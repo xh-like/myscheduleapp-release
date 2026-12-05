@@ -1,5 +1,5 @@
 {
-    "versionCode": 185,
+    "versionCode": 186,
     "versionName": "4.0",
     "apkUrl": "https://ghfast.top/https://raw.githubusercontent.com/xh-like/myscheduleapp-release/main/app-release.apk",
     "mirrors": [
@@ -9,10 +9,10 @@
         "https://raw.githubusercontent.com/xh-like/myscheduleapp-release/main/app-release.apk",
         "https://xh-like.github.io/myscheduleapp-release/app-release.apk"
     ],
-    "size": 6836655,
-    "sha256": "DF5FE22DC967682CEA115E26E4C37EAA34C7940444AE0BD8194F700C001232F5",
+    "size": 6853035,
+    "sha256": "E13217AA707348FB6C8A5BA29B2972D0E245FAB571351C9B2278CFF226364157",
     "force": false,
-    "publishedAt": "2026-12-05 14:04",
+    "publishedAt": "2026-12-05 14:13",
     "notes": [
         "优化软件ui，接入更多功能"
     ]
